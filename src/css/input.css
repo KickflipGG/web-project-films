@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-main: #0b0d12;       
+  --color-bg-surface: #151922;   
+  --color-bg-elevated: #1e2430;   
+  
+  --color-text-main: #f8fafc;     
+  --color-text-muted: #94a3b8;    
+  --color-border: #262e3d;       
+  
+  --color-primary: #e11d48;       
+  --color-primary-hover: #be123c; 
+  --color-accent: #f59e0b;        
+
+  --color-seat-free: #334155;     
+  --color-seat-selected: #e11d48; 
+  --color-seat-taken: #1e2430;    
+  --color-danger: #b91c1c;
+  --font-main: "Montserrat", sans-serif;
+}
